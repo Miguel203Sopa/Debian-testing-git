@@ -1,0 +1,291 @@
+m-deb@home-debian:~$ ls
+applications  Documentos  Imágenes  Plantillas  repositories  Vídeos
+Descargas     Escritorio  Música    Público     rtl8821CU
+m-deb@home-debian:~$ cd repositories
+m-deb@home-debian:~/repositories$ ls
+Debian-testing-git
+m-deb@home-debian:~/repositories$ git terminal
+git: 'terminal' no es un comando de git. Mira 'git --help'.
+m-deb@home-debian:~/repositories$ git help
+uso: git [-v | --version] [-h | --help] [-C <ruta>] [-c <nombre>=<valor>]
+           [--exec-path[=<ruta>]] [--html-path] [--man-path] [--info-path]
+           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]
+           [--git-dir=<ruta>] [--work-tree=<ruta>] [--namespace=<nombre>]
+           [--super-prefix=<ruta>] [--config-env=<nombre>=<variable-de-entorno>]
+           <comando> [<argumentos>]
+
+Estos son comandos comunes de Git usados en varias situaciones:
+
+comenzar un área de trabajo (mira también: git help tutorial)
+   clone     Clonar un repositorio dentro de un nuevo directorio
+   init      Crear un repositorio de Git vacío o reinicia el que ya existe
+
+trabajar en los cambios actuales (mira también: git help everyday)
+   add       Agregar contenido de archivos al índice
+   mv        Mover o cambiar el nombre a archivos, directorios o enlaces simbólicos
+   restore   Restaurar archivos del árbol de trabajo
+   rm        Borrar archivos del árbol de trabajo y del índice
+
+examinar el historial y el estado (mira también: git help revisions)
+   bisect    Usar la búsqueda binaria para encontrar el commit que introdujo el bug
+   diff      Mostrar los cambios entre commits, commit y árbol de trabajo, etc
+   grep      Imprimir las líneas que concuerden con el patrón
+   log       Mostrar los logs de los commits
+   show      Mostrar varios tipos de objetos
+   status    Mostrar el estado del árbol de trabajo
+
+crecer, marcar y ajustar tu historial común
+   branch    Listar, crear, o borrar ramas
+   commit    Grabar los cambios al repositorio
+   merge     Juntar dos o más historiales de desarrollo juntos
+   rebase    Volver a aplicar commits en la punta de otra rama
+   reset     Reiniciar el HEAD actual a un estado específico
+   switch    Cambiar de branch
+   tag       Crear, listar, borrar o verificar un objeto de tag firmado con GPG
+
+colaborar (mira también: git help workflows)
+   fetch     Descargar objetos y referencias de otro repositorio
+   pull      Realizar un fetch e integra con otro repositorio o rama local
+   push      Actualizar referencias remotas junto con sus objetos asociados
+
+'git help -a' y 'git help -g' listan los subcomandos disponibles y algunas
+guías de concepto. Consulta 'git help <command>' o 'git help <concepto>'
+para leer sobre un subcomando o concepto específico.
+Mira 'git help git' para una vista general del sistema.
+m-deb@home-debian:~/repositories$ sudo dmidecode --type memory
+[sudo] contraseña para m-deb: 
+# dmidecode 3.4
+Getting SMBIOS data from sysfs.
+SMBIOS 2.6 present.
+
+Handle 0x0038, DMI type 16, 15 bytes
+Physical Memory Array
+	Location: System Board Or Motherboard
+	Use: System Memory
+	Error Correction Type: None
+	Maximum Capacity: 4 GB
+	Error Information Handle: Not Provided
+	Number Of Devices: 4
+
+Handle 0x0039, DMI type 16, 15 bytes
+Physical Memory Array
+	Location: System Board Or Motherboard
+	Use: Flash Memory
+	Error Correction Type: None
+	Maximum Capacity: 4 MB
+	Error Information Handle: Not Provided
+	Number Of Devices: 1
+
+Handle 0x003A, DMI type 17, 28 bytes
+Memory Device
+	Array Handle: 0x0038
+	Error Information Handle: Not Provided
+	Total Width: 64 bits
+	Data Width: 64 bits
+	Size: 1 GB
+	Form Factor: DIMM
+	Set: 1
+	Locator: XMM1
+	Bank Locator: Not Specified
+	Type: DDR3
+	Type Detail: Synchronous
+	Speed: 1333 MT/s
+	Manufacturer: JEDEC ID:02 FE
+	Serial Number: 4C1B0654
+	Asset Tag: Not Specified
+	Part Number: EBJ10UE8BDF0-DJ-F
+	Rank: 1
+
+Handle 0x003B, DMI type 17, 28 bytes
+Memory Device
+	Array Handle: 0x0038
+	Error Information Handle: Not Provided
+	Total Width: 64 bits
+	Data Width: 64 bits
+	Size: 1 GB
+	Form Factor: DIMM
+	Set: 1
+	Locator: XMM2
+	Bank Locator: Not Specified
+	Type: DDR3
+	Type Detail: Synchronous
+	Speed: 1333 MT/s
+	Manufacturer: JEDEC ID:80 2C
+	Serial Number: DD4E3D29
+	Asset Tag: Not Specified
+	Part Number: 4JTF12864AZ-1G4D1
+	Rank: 1
+
+Handle 0x003C, DMI type 17, 28 bytes
+Memory Device
+	Array Handle: 0x0038
+	Error Information Handle: Not Provided
+	Total Width: 64 bits
+	Data Width: 64 bits
+	Size: 1 GB
+	Form Factor: DIMM
+	Set: 2
+	Locator: XMM3
+	Bank Locator: Not Specified
+	Type: DDR3
+	Type Detail: Synchronous
+	Speed: 1333 MT/s
+	Manufacturer: JEDEC ID:80 CE
+	Serial Number: 7E385B47
+	Asset Tag: Not Specified
+	Part Number: M378B2873FH0-CH9
+	Rank: 1
+
+Handle 0x003D, DMI type 17, 28 bytes
+Memory Device
+	Array Handle: 0x0038
+	Error Information Handle: Not Provided
+	Total Width: 64 bits
+	Data Width: 64 bits
+	Size: 1 GB
+	Form Factor: DIMM
+	Set: 2
+	Locator: XMM4
+	Bank Locator: Not Specified
+	Type: DDR3
+	Type Detail: Synchronous
+	Speed: 1333 MT/s
+	Manufacturer: JEDEC ID:80 2C
+	Serial Number: CCDE3229
+	Asset Tag: Not Specified
+	Part Number: 4JTF12864AZ-1G4D1
+	Rank: 1
+
+Handle 0x003F, DMI type 17, 28 bytes
+Memory Device
+	Array Handle: 0x0039
+	Error Information Handle: Not Provided
+	Total Width: 2 bits
+	Data Width: 2 bits
+	Size: 4 MB
+	Form Factor: Chip
+	Set: None
+	Locator: SYSTEM ROM
+	Bank Locator: Not Specified
+	Type: Flash
+	Type Detail: Non-Volatile
+	Speed: Unknown
+	Manufacturer: Not Specified
+	Serial Number: Not Specified
+	Asset Tag: Not Specified
+	Part Number: Not Specified
+	Rank: Unknown
+
+m-deb@home-debian:~/repositories$ ping ethernet
+ping: ethernet: Nombre o servicio desconocido
+m-deb@home-debian:~/repositories$ ping github.com
+PING github.com (140.82.112.4) 56(84) bytes of data.
+64 bytes from lb-140-82-112-4-iad.github.com (140.82.112.4): icmp_seq=1 ttl=41 time=75.8 ms
+64 bytes from lb-140-82-112-4-iad.github.com (140.82.112.4): icmp_seq=2 ttl=41 time=76.0 ms
+64 bytes from lb-140-82-112-4-iad.github.com (140.82.112.4): icmp_seq=3 ttl=41 time=75.3 ms
+64 bytes from lb-140-82-112-4-iad.github.com (140.82.112.4): icmp_seq=4 ttl=41 time=73.4 ms
+64 bytes from lb-140-82-112-4-iad.github.com (140.82.112.4): icmp_seq=5 ttl=41 time=78.2 ms
+^C
+--- github.com ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4005ms
+rtt min/avg/max/mdev = 73.382/75.751/78.231/1.548 ms
+m-deb@home-debian:~/repositories$ lscpu
+Arquitectura:                            x86_64
+  modo(s) de operación de las CPUs:      32-bit, 64-bit
+  Tamaños de las direcciones:            36 bits physical, 48 bits virtual
+  Orden de los bytes:                    Little Endian
+CPU(s):                                  2
+  Lista de la(s) CPU(s) en línea:        0,1
+ID de fabricante:                        GenuineIntel
+  Nombre del modelo:                     Pentium(R) Dual-Core  CPU      E6300  @
+                                          2.80GHz
+    Familia de CPU:                      6
+    Modelo:                              23
+    Hilo(s) de procesamiento por núcleo: 1
+    Núcleo(s) por «socket»:              2
+    «Socket(s)»:                         1
+    Revisión:                            10
+    CPU(s) scaling MHz:                  57%
+    CPU MHz máx.:                        2800.0000
+    CPU MHz mín.:                        1596.0000
+    BogoMIPS:                            5586.15
+    Indicadores:                         fpu vme de pse tsc msr pae mce cx8 apic
+                                          sep mtrr pge mca cmov pat pse36 clflus
+                                         h dts acpi mmx fxsr sse sse2 ht tm pbe 
+                                         syscall nx lm constant_tsc arch_perfmon
+                                          pebs bts rep_good nopl cpuid aperfmper
+                                         f pni dtes64 monitor ds_cpl est tm2 sss
+                                         e3 cx16 xtpr pdcm xsave lahf_lm pti dth
+                                         erm
+Cachés (suma de todas):                  
+  L1d:                                   64 KiB (2 instancias)
+  L1i:                                   64 KiB (2 instancias)
+  L2:                                    2 MiB (1 instancia)
+NUMA:                                    
+  Modo(s) NUMA:                          1
+  CPU(s) del nodo NUMA 0:                0,1
+Vulnerabilidades:                        
+  Gather data sampling:                  Not affected
+  Indirect target selection:             Not affected
+  Itlb multihit:                         KVM: Mitigation: VMX unsupported
+  L1tf:                                  Mitigation; PTE Inversion
+  Mds:                                   Vulnerable: Clear CPU buffers attempted
+                                         , no microcode; SMT disabled
+  Meltdown:                              Mitigation; PTI
+  Mmio stale data:                       Unknown: No mitigations
+  Reg file data sampling:                Not affected
+  Retbleed:                              Not affected
+  Spec rstack overflow:                  Not affected
+  Spec store bypass:                     Vulnerable
+  Spectre v1:                            Mitigation; usercopy/swapgs barriers an
+                                         d __user pointer sanitization
+  Spectre v2:                            Mitigation; Retpolines; STIBP disabled;
+                                          RSB filling; PBRSB-eIBRS Not affected;
+                                          BHI Not affected
+  Srbds:                                 Not affected
+  Tsa:                                   Not affected
+  Tsx async abort:                       Not affected
+  Vmscape:                               Not affected
+m-deb@home-debian:~/repositories$ sudo dmidecode -t bios
+[sudo] contraseña para m-deb: 
+# dmidecode 3.4
+Getting SMBIOS data from sysfs.
+SMBIOS 2.6 present.
+
+Handle 0x0001, DMI type 0, 24 bytes
+BIOS Information
+	Vendor: Hewlett-Packard
+	Version: 786G2 v01.09
+	Release Date: 08/25/2009
+	Address: 0xE0000
+	Runtime Size: 128 kB
+	ROM Size: 4 MB
+	Characteristics:
+		PCI is supported
+		PNP is supported
+		BIOS is upgradeable
+		BIOS shadowing is allowed
+		Boot from CD is supported
+		Selectable boot is supported
+		EDD is supported
+		Print screen service is supported (int 5h)
+		8042 keyboard services are supported (int 9h)
+		Serial services are supported (int 14h)
+		Printer services are supported (int 17h)
+		ACPI is supported
+		USB legacy is supported
+		LS-120 boot is supported
+		ATAPI Zip drive boot is supported
+		BIOS boot specification is supported
+		Function key-initiated network boot is supported
+		Targeted content distribution is supported
+	BIOS Revision: 1.9
+
+Handle 0x0037, DMI type 13, 22 bytes
+BIOS Language Information
+	Language Description Format: Long
+	Installable Languages: 1
+		en|US|iso8859-1
+	Currently Installed Language: en|US|iso8859-1
+
+m-deb@home-debian:~/repositories$ 

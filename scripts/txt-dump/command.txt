@@ -1,0 +1,24 @@
+elegiste el comando a
+elegiste el comando a
+elegiste el comando a
+elegiste el comando a
+elegiste el comando b
+elegiste el comando a
+En la rama main
+Tu rama está actualizada con 'origin/main'.
+
+Cambios no rastreados para el commit:
+  (usa "git add <archivo>..." para actualizar lo que será confirmado)
+  (usa "git restore <archivo>..." para descartar los cambios en el directorio de trabajo)
+	modificados:     ../README.md
+
+Archivos sin seguimiento:
+  (usa "git add <archivo>..." para incluirlo a lo que será confirmado)
+	../registro.txt
+	.practica-scripts-comparadores.sh.swp
+	.practica-scripts-operadores.sh.swp
+	ejercicio-scripts-1.sh
+	repaso-scripts-1.sh
+	txt-dump/
+
+sin cambios agregados al commit (usa "git add" y/o "git commit -a")
